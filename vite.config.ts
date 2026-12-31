@@ -4,11 +4,11 @@ import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
 
-export default defineConfig(() => {
+export default defineConfig(({command}) => {
   return {
-    // Relative asset base ensures static exports work inside GitHub Pages subdirectories
-    // (e.g. https://username.github.io/repo-name/).
-    base: './',
+    // Use relative paths in production builds so GitHub Pages subdirectories work
+    // (username.github.io/repo-name/), while keeping '/' for reliable dev server routing.
+    base: command === 'build' ? './' : '/',
     plugins: [
       react(),
       tailwindcss(),
