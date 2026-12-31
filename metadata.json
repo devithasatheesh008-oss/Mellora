@@ -1,0 +1,6 @@
+{
+  "name": "Aura Beauty",
+  "description": "Minimalist luxury cosmetics showcase, price list, and interactive shopping bag for Aura Beauty.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
